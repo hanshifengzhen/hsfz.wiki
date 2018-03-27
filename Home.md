@@ -1,1 +1,1 @@
-Welcome to the hsfz wiki!
+欢迎来到汉室纷争的wiki，这里讲为您提供汉室纷争团队的技术支持。
